@@ -619,7 +619,8 @@
   "tx:0xf986f2e0e7a51bbe5e9586f6e3d1bfe429bfd441ea9403e2a0dfb25ff43aa764",
   "tx:0xf9cfa1ffede71adf1c8d4a61de60913d5a17f27784679f23786695a7c62e3ff3",
   "tx:0xf9de3d704ac3753f99a93d021dfd624a0746f4a48a775577ce1975ad8dff0a0e",
-  "tx:0xfdef5dc2208d620ba64e021123db5c9ab05d8d61b0c38c8015d3d7c8de128164"
+  "tx:0xfdef5dc2208d620ba64e021123db5c9ab05d8d61b0c38c8015d3d7c8de128164",
+  "tx:0xff83178bab614fb1b6f494ab461898f8bb8bd97d8e6f4d0c2e6b7fd7a7c9e33b"
  ],
  "keepalive_week": "2026-W48",
  "initialized": true,
@@ -2933,7 +2934,7 @@
  "hb_last": "2026-11-26T12:35:04.819462+00:00",
  "hb_alerts": 0,
  "truth_last_id": "117707589529384323",
- "alive_at": "2026-12-01T13:55:35+00:00",
+ "alive_at": "2026-12-01T14:05:46+00:00",
  "status_msg": {
   "5469478113": 150
  },
