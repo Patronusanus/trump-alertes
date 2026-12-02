@@ -2962,9 +2962,7 @@
  "status_msg": {
   "5469478113": 154
  },
- "crypto_fails": {
-  "0x94845333028b1204fbe14e1278fd4adde46b22ce": 1
- },
+ "crypto_fails": {},
  "ia_day": "2026-12-02",
  "ia_count": 1
 }
