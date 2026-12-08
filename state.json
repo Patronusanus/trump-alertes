@@ -2973,14 +2973,12 @@
  ],
  "hb_last": "2026-11-26T12:35:04.819462+00:00",
  "hb_alerts": 0,
- "truth_last_id": "117750307054553210",
+ "truth_last_id": "117750459401151560",
  "alive_at": "2026-12-08T11:27:09+00:00",
  "status_msg": {
   "5469478113": 180
  },
- "crypto_fails": {
-  "0x94845333028b1204fbe14e1278fd4adde46b22ce": 1
- },
+ "crypto_fails": {},
  "ia_day": "2026-12-08",
- "ia_count": 2
+ "ia_count": 3
 }
